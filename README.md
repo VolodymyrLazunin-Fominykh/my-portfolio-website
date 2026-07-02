@@ -26,7 +26,7 @@ My first website built while learning web development. This project showcases wh
 
 ## 🔗 Live Demo
 
-[View Live Website](https://novea-portfolio.netlify.app/portfolio) ← Add after deployment
+[View Live Website](https://novea-portfolio.netlify.app/portfolio)
 
 ## 💻 Local Development
 
