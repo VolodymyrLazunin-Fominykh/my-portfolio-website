@@ -58,7 +58,7 @@ My first website built while learning web development. This project showcases wh
 
 ## 👤 Author
 
-[Your Name]
+Volodymyr Lazunin-Fominykh
 
 - Learning Journey: Week 1 of 3-Month Bootcamp
 - GitHub: [@VolodymyrLazunin-Fominykh](https://github.com/VolodymyrLazunin-Fominykh)
