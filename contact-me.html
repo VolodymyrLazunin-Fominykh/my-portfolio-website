@@ -6,7 +6,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="css/style.css" />
-    <title>Novea.</title>
+    <title>Novea. | Contact Me</title>
   </head>
   <body>
     <!-- Nav Bar here -->
@@ -23,14 +23,15 @@
 
     <main class="container">
       <div class="presentation">
-        <div class="badge">NoCost</div>
+        <div class="badge">Get in touch</div>
         <h1>Contact Me !</h1>
         <p>
-          I'm willing to know your impression of my website !
+          Want to work together, or just want to say hi? Send me a message.
         </p>
       </div>
       <div class="content">
-        <form>
+        <form method="POST" data-netlify="true" name="contact">
+            <input type="hidden" name="form-name" value="contact" />
             <div>
               <label for="name">Your Name :</label>
               <input
@@ -63,27 +64,33 @@
             </div>
             <div>
               <label>How did you find me?</label>
-      
+
               <input type="radio" id="google" name="source" value="google" />
               <label for="google">Google</label>
-      
+
               <input type="radio" id="github" name="source" value="github" />
-              <label for="google">GitHub</label>
-      
+              <label for="github">GitHub</label>
+
               <input type="radio" id="other" name="source" value="other" />
-              <label for="google">Other</label>
+              <label for="other">Other</label>
             </div>
             <button type="submit">Send Message</button>
           </form>
+        <section>
+          <h2>Or reach me directly</h2>
+          <p>
+            Email: <a href="mailto:volodymyr.lazunin@gmail.com">volodymyr.lazunin@gmail.com</a><br />
+            GitHub: <a href="https://github.com/VolodymyrLazunin-Fominykh">VolodymyrLazunin-Fominykh</a>
+          </p>
+        </section>
       </div>
     </main>
     <footer>
       <div class="footer-links">
-        <a href="https://www.instagram.com/volonol03">Instagram Acount</a>
-        <a href="https://github.com/VolodymyrLazunin-Fominykh">Github Acount</a>
+        <a href="https://www.instagram.com/volonol03">Instagram</a>
+        <a href="https://github.com/VolodymyrLazunin-Fominykh">GitHub</a>
       </div>
       <div class="copy"><p>&copy; 2026 V.LAZUNIN-FOMINYKH. All rights reserved.</p></div>
-      
     </footer>
   </body>
 </html>

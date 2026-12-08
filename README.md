@@ -1,34 +1,34 @@
 # My Personal Portfolio Website
 
-My first website built while learning web development. This project showcases what I've learned in Week 1: HTML, CSS, Flexbox, Grid, and Responsive Design. This project is my Portfolio SO it's going to be Always updated. No matter what.
+My personal portfolio. It presents who I am, my skills and my projects. It is live at https://novea.netlify.app
 
-## 🚀 Features
+## Features
 
 - Responsive design (mobile, tablet, desktop)
-- Modern navigation bar
-- Contact form
+- Navigation bar
+- Contact form (Netlify Forms)
 - Skills showcase
 - Project cards
-- Smooth animations
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - HTML5
 - CSS3
+- JavaScript
 - Flexbox
 - CSS Grid
 - Responsive Design
 
-## 📸 Screenshots
+## Screenshots
 
 ![Homepage](./screenshots/home.png)
 ![Contact Section](./screenshots/contact-me.png)
 
-## 🔗 Live Demo
+## Live Demo
 
-[View Live Website](https://novea-portfolio.netlify.app/portfolio)
+[View Live Website](https://novea.netlify.app)
 
-## 💻 Local Development
+## Local Development
 
 1. Clone the repository
 
@@ -38,31 +38,29 @@ My first website built while learning web development. This project showcases wh
 
 2. Open `index.html` in your browser
 
-## 🎯 What I Learned
+## What I Learned
 
 - HTML semantic structure
 - CSS styling and layouts
 - Flexbox for navigation and cards
 - CSS Grid for project gallery
-- Media queries for responsiveness ( not a lot, tried responsiveness on its own)
+- Media queries for responsiveness
 - Git and GitHub workflow
 
-## 🔮 Future Improvements
+## Future Improvements
 
-- [ ] Add JavaScript interactivity
-- [ ] Improve and Make contact form functional
 - [ ] Add more projects
 - [ ] Improve animations
 - [ ] Improve Navigation bar
 - [ ] Add light mode
 
-## 👤 Author
+## Author
 
 Volodymyr Lazunin-Fominykh
 
-- Learning Journey: Week 1 of 3-Month Bootcamp
+- Studying development in BUT Informatique at Aubiere
 - GitHub: [@VolodymyrLazunin-Fominykh](https://github.com/VolodymyrLazunin-Fominykh)
 
-## 📄 License
+## License
 
 This project is open source and available for learning purposes.
